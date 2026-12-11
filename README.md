@@ -1,21 +1,19 @@
-<!-- ascii-magic-art banner goes here — pick one from npx ascii-magic-art -->
+# Avinash Sri-Kumeran
 
-# Hey, I'm Avi 👋
+**CS & Math @ UIUC · ML Researcher @ NCSA · Prev SWE Intern @ IBM**
 
-**Math + CS @ UIUC | Building tools that make complexity disappear**
-
-I build systems that amplify what people can do. Whether it's enterprise data pipelines, autonomous game engines, or wildfire detection models, the throughline is the same: take something hard and make it accessible.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avinash-sri-kumeran-695191203/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=github&logoColor=white)](https://avisrikumeran.github.io)
+[![Website](https://img.shields.io/badge/avisrikumeran.com-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://avisrikumeran.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avinash-sri-kumeran)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aus4@illinois.edu)
 
 ---
 
-## 🔥 Recent Highlights
+### Selected Work
 
-| Project | Stack | Impact |
-|---------|-------|--------|
-| [**Granite Query**](https://granitequery.live) | Python, IBM Granite, Transformers, HuggingFace | 🔍 Fine tuned IBM Granite models for intelligent text to SQL querying; live and deployed |
-| [**Walkyn Far**](https://walkynfar.com) | Luau, Roblox Studio, Multi Agent Orchestration, DeepSeek, Claude API, SQLite | 🎮 Autonomous game development engine with multi model agent pipeline; procedural world generation; in development |
-| [**Wildfire Detection CNN**](https://github.com/avisrikumeran) | Python, PyTorch, OpenCV | 🔥 CNN for real time wildfire detection from satellite imagery; provisional patent 63/538,870 |
+| Project | Stack | What it is |
+|---------|-------|------------|
+| [**Granite Query**](https://granitequery.live) ([repo](https://github.com/AviSrikumeran/granitequery)) | Python, PyTorch, IBM Granite, Hugging Face | UIUC CS 410 project; reproducible DeepSeek-to-Granite reasoning distillation, data filtering, and fine-tuning experiments |
+| [**SynCode BibTeX**](https://avisrikumeran.github.io/syncode-bibtex/) ([repo](https://github.com/AviSrikumeran/syncode-bibtex)) | Python, Lark, SynCode | Structured LLM Research Group (NCSA); context-free grammar constrained LLM decoding for BibTeX generation |
+| [**Cat Ready**](https://cat-ready.vercel.app) ([repo](https://github.com/AviSrikumeran/Cat_Ready)) | Python, Multimodal AI, Voice | HackIllinois 2026 submission with Caterpillar; voice-first pre-op heavy equipment inspection assistant |
+| [**Walkyn Far**](https://walkynfar.com) | Game Dev, Prototyping | Wordless solo fantasy adventure game currently in prototyping |
+| [**Wildfire Detection System (Provisional Patent)**](https://avisrikumeran.github.io/wildfire-detection-patent/) ([repo](https://github.com/AviSrikumeran/wildfire-detection-patent)) | Computer Vision, IoT, Patent Paper | 2023 high-school provisional patent (63/538,870) exploring drone-based computer vision, thermal, and CO sensor wildfire detection |
